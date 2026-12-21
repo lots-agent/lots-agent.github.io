@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 250" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media(max-width:710px) {
+ .tool text, .tool use[href="#check"], .tool use[href="#pill"]{display:none}
+ .tool .badge{transform:translate(50px,0) scale(1.6)}
+ .tool .link{stroke-width:2}
+}
+@media(min-width:711px){.tool .link{display:none}}
+</style>
+<defs>
+ <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9f1ff"/></linearGradient>
+ <linearGradient id="sides"><stop stop-color="#dceaff"/><stop offset=".4" stop-color="#fff"/><stop offset=".77" stop-color="#e9f1ff"/><stop offset="1" stop-color="#7aa6fe"/></linearGradient>
+ <linearGradient id="blue" x2=".9" y2="1"><stop stop-color="#79b4ff"/><stop offset=".5" stop-color="#367bfe"/><stop offset="1" stop-color="#1438ad"/></linearGradient>
+ <linearGradient id="dark" x2=".25" y2="1"><stop stop-color="#294990"/><stop offset=".7" stop-color="#0e224d"/><stop offset="1" stop-color="#1b3879"/></linearGradient>
+ <linearGradient id="in"><stop stop-color="#c0d4fa"/><stop offset="1" stop-color="#659bff"/></linearGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#214cad" flood-opacity=".12"/></filter>
+ <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+ <rect id="tile" x="-27" y="-27" width="54" height="54" rx="13" stroke="#c6d8f0" fill="url(#edge)"/>
+ <path id="spark" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z" fill="#427ef5"/>
+ <g id="doc" stroke="currentColor"><path d="M-9 -10q0 -2 2 -2H3L9 -6V10q0 2 -2 2H-7q-2 0 -2 -2ZM3 -12V-6H9M-4 0H4M-4 5H2"/></g>
+ <g id="fx" stroke="currentColor"><path d="M-11 -7H10L5 -12M11 7H-10L-5 12"/><circle r="5.7" fill="white"/><path d="M1.7 -2H-1a1 1 0 0 0 0 2H1a1 1 0 0 1 0 2H-1.7M0 -3V-2M0 2V3" stroke-width="1.35"/></g>
+ <g id="calc" stroke="currentColor"><rect x="-9.5" y="-12" width="19" height="24" rx="3"/><path d="M-5 -7H5V-4H-5ZM-5 1h.1M0 1h.1M5 1h.1M-5 6h.1M0 6h.1M5 6h.1" stroke-width="2"/></g>
+ <g id="check"><circle r="10" fill="#e7efff"/><path d="m-4 0 3 3 5 -6" stroke="#2962e8" stroke-width="2"/></g>
+ <rect id="pill" x="-116" y="-28" width="232" height="56" rx="14" fill="#fff" stroke="#bdd3fc" stroke-width="1.3"/>
+ <g id="dots"><circle r="4" fill="currentColor"/><circle r="7" stroke="currentColor" opacity=".32"/></g>
+</defs>
+<!-- The full space -->
+<g stroke="url(#in)" stroke-width="1.55">
+ <path d="M155 37C360 37 316 125 465 125M226 57C334 57 353 125 465 125M288 83C381 83 383 125 458 125M155 211C360 211 316 125 465 125M226 191C334 191 353 125 465 125M288 166C381 166 383 125 458 125M180 125H459"/>
+</g>
+<g stroke="#557096" stroke-width="1.9" filter="url(#shadow)">
+ <g transform="translate(67 64)"><use href="#tile" stroke-width="1.1"/><circle cx="-2" cy="-2" r="9"/><path d="M5 5 12 12"/></g>
+ <g transform="translate(67 130)"><use href="#tile" stroke-width="1.1"/><ellipse cy="-8" rx="10" ry="4"/><path d="M-10 -8V8a10 4 0 0 0 20 0V-8M-10 0a10 4 0 0 0 20 0"/></g>
+ <g transform="translate(67 196)"><use href="#tile" stroke-width="1.1"/><path d="M-5 -7 -12 0 -5 7M5 -7 12 0 5 7M2 -10 -2 10"/></g>
+ <g transform="translate(135 39)"><use href="#tile" stroke-width="1.1"/><rect x="-11" y="-9" width="22" height="20" rx="3"/><path d="M-6 -12V-6M6 -12V-6M-11 -2H11M-5 3h.2M0 3h.2M5 3h.2"/></g>
+ <g transform="translate(135 105)"><use href="#tile"/><use href="#doc" color="#2361f1"/></g>
+ <g transform="translate(135 171)"><use href="#tile" stroke-width="1.1"/><path d="M-11 -10V10H12M-5 4V0M2 4V-8M9 4V-4"/></g>
+ <g transform="translate(203 70)"><use href="#tile"/><use href="#fx" color="#008c82"/></g>
+ <g transform="translate(203 136)"><use href="#tile" stroke-width="1.1"/><circle r="11"/><ellipse rx="5" ry="11"/><path d="M-11 0H11"/></g>
+ <g transform="translate(203 202)"><use href="#tile" stroke-width="1.1"/><rect x="-11" y="-10" width="22" height="20" rx="3"/><path d="M-11 -3H11M-11 4H11M-3 -3V10"/></g>
+ <g transform="translate(271 51)"><use href="#tile" stroke-width="1.1"/><path d="M0 12Q-9 2 -9 -3a9 9 0 1 1 18 0Q9 2 0 12Z"/><circle cy="-3" r="3"/></g>
+ <g transform="translate(271 117)"><use href="#tile"/><use href="#calc" color="#8251d4"/></g>
+ <g transform="translate(271 183)"><use href="#tile" stroke-width="1.1"/><path d="M-11 0H-6L-2 -10 3 10 7 0H12"/></g>
+</g>
+<g color="#6496f4"><use href="#dots" x="340" y="92"/><use href="#dots" x="391" y="125"/><use href="#dots" x="342" y="167"/></g>
+<!-- Task-specific space -->
+<g stroke-width="2">
+ <path d="M600 125C705 125 674 51 768 51" stroke="#59bfb5"/>
+ <path d="M600 125H768" stroke="#a088ef"/>
+ <path d="M600 125C705 125 674 199 768 199" stroke="#5592ff"/>
+</g>
+<use href="#dots" x="699" y="81" color="#1eafa1"/><use href="#dots" x="725" y="125" color="#936ee1"/><use href="#dots" x="678" y="149" color="#3b7aff"/>
+<g filter="url(#shadow)" font-family="Arial, sans-serif" font-weight="600" font-size="18" fill="#172e53">
+ <g class="tool" transform="translate(879 51)"><path class="link" d="M-116 0H-80" stroke="#59bfb5"/><use href="#pill"/><g class="badge"><rect x="-104" y="-19" width="38" height="38" fill="#e1faf5" rx="10"/><use href="#fx" transform="translate(-85) scale(.85)" color="#008c82" fill="none" stroke-width="2"/></g><text x="-52" y="6">ExchangeRate</text><use href="#check" x="92" fill="none"/></g>
+ <g class="tool" transform="translate(879 125)"><path class="link" d="M-116 0H-80" stroke="#a088ef"/><use href="#pill"/><g class="badge"><rect x="-104" y="-19" width="38" height="38" fill="#f1ebff" rx="10"/><use href="#calc" transform="translate(-85) scale(.85)" color="#8251d4" fill="none" stroke-width="2"/></g><text x="-52" y="6">Calculator</text><use href="#check" x="92" fill="none"/></g>
+ <g class="tool" transform="translate(879 199)"><path class="link" d="M-116 0H-80" stroke="#5592ff"/><use href="#pill"/><g class="badge"><rect x="-104" y="-19" width="38" height="38" fill="#e7f0ff" rx="10"/><use href="#doc" transform="translate(-85) scale(.85)" color="#2361f1" fill="none" stroke-width="2"/></g><text x="-52" y="6">DocRetrieve</text><use href="#check" x="92" fill="none"/></g>
+</g>
+<!-- Agent -->
+<g transform="translate(530 124)">
+ <circle r="108" stroke="#b8d2ff" stroke-dasharray="4 7"/><circle r="94" fill="#e7f1ff" fill-opacity=".75" stroke="#c9defe"/>
+ <ellipse cy="88" rx="75" ry="17" filter="url(#blur)" fill="#548df7" opacity=".33"/>
+ <g stroke="#3471e8" stroke-width="1.5">
+  <path d="M-82 55V70Q-82 76 -72 80L-12 103Q0 108 12 103L72 80Q82 76 82 70V55Z" fill="url(#blue)"/>
+  <path d="M-82 51V61Q-82 67 -72 71L-12 94Q0 99 12 94L72 71Q82 67 82 61V51Z" fill="url(#sides)"/>
+  <path d="M-72 43 -12 20Q0 15 12 20L72 43Q93 51 72 60L12 83Q0 88 -12 83L-72 60Q-93 51 -72 43Z" fill="url(#edge)"/>
+ </g>
+ <ellipse cy="49" rx="49" ry="17" fill="#2f65e1" opacity=".3" filter="url(#blur)"/>
+ <g stroke="#285dd1" stroke-width="2">
+  <rect x="-34" y="-4" width="68" height="59" rx="25" fill="url(#sides)"/>
+  <path d="M-31 4C-62 4 -67 38 -50 40Q-39 42 -31 17M31 4C62 4 67 38 50 40Q39 42 31 17" fill="url(#edge)"/>
+  <path d="M0 -56V-82" stroke-width="4"/>
+  <circle cy="-86" r="8" fill="url(#blue)"/>
+  <rect x="-66" y="-36" width="132" height="36" rx="13" fill="url(#blue)"/>
+  <rect x="-56" y="-65" width="112" height="83" rx="32" fill="url(#sides)"/>
+  <rect x="-46" y="-52" width="92" height="59" rx="25" fill="url(#dark)" stroke="#8fabec"/>
+ </g>
+ <path d="M-45 -50Q-39 -60 -21 -60H19" stroke="white" stroke-width="4"/>
+ <circle cx="-2" cy="-88" r="2.5" fill="white"/>
+ <g fill="#88ebff"><rect x="-24" y="-33" width="10" height="18" rx="5"/><rect x="14" y="-33" width="10" height="18" rx="5"/></g>
+ <path d="M-6 -14Q0 -8 6 -14" stroke="#8feeff" stroke-width="3"/>
+ <path d="m-11 37 11 5 11 -5M-11 32l11 5 11 -5" stroke="#3275ff" stroke-width="2.6"/>
+ <path d="m-12 27 12 6 12 -6 -12 -6Z" fill="#3275ff"/>
+ <use href="#spark" x="-84" y="-57"/><use href="#spark" x="85" y="31"/><use href="#spark" transform="translate(74 -78) scale(1.3)"/><use href="#spark" transform="translate(91 -61) scale(.55)"/>
+</g>
+</svg>
